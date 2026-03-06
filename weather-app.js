@@ -1,4 +1,4 @@
-const apiKey = "2767cdaf187e2fd8274c964310a52848";
+const apiKey = "";
 const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
 const searchBox = document.querySelector(".search input");
 const searchBtn = document.querySelector(".search button");
@@ -44,4 +44,5 @@ searchBox.addEventListener("keypress", (e) => {
     if (e.key === "Enter") {
         checkWeather(searchBox.value);
     }
+
 });
